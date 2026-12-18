@@ -1,5 +1,3 @@
-# EIA_930
-Reproducible 2025 Form EIA-930 simulation comparing 24-hour persistence vs. lightweight ML for carbon-aware AI batch scheduling across CISO, SWPP, and LGEE.
 # Forecast-Dependent Carbon Savings for Flexible AI Batch Jobs (Form EIA-930, 2025)
 
 Reproducible Python pipeline and output artifacts evaluating how much of an ideal oracle's generation-based CO₂ savings survive realistic forecasting when comparing **24-hour persistence** against a **lightweight gradient-boosted model (`HistGradientBoostingRegressor`)** across three contrasting U.S. Form EIA-930 balancing authorities in 2025.
