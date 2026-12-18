@@ -1,0 +1,14 @@
+{
+  "run_utc": "2026-12-18T22:09:45.290924+00:00",
+  "selected_bas": [
+    "CISO",
+    "SWPP",
+    "LGEE"
+  ],
+  "emission_factors_kg_mwh": {
+    "coal_mw": 1047.7983747,
+    "gas_mw": 435.4486752,
+    "oil_mw": 1115.8372302
+  },
+  "panel_rows": 52632
+}

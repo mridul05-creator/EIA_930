@@ -1,0 +1,35 @@
+{
+  "run_utc": "2026-12-18T22:18:57.944309+00:00",
+  "seed": 42,
+  "tuning": {
+    "CISO": {
+      "best_config": "HGB_shallow",
+      "val_2024_mae": {
+        "HGB_shallow": 21.02,
+        "HGB_medium": 21.189,
+        "HGB_deep": 21.69
+      }
+    },
+    "SWPP": {
+      "best_config": "HGB_shallow",
+      "val_2024_mae": {
+        "HGB_shallow": 65.921,
+        "HGB_medium": 73.075,
+        "HGB_deep": 74.332
+      }
+    },
+    "LGEE": {
+      "best_config": "HGB_shallow",
+      "val_2024_mae": {
+        "HGB_shallow": 22.905,
+        "HGB_medium": 24.871,
+        "HGB_deep": 26.102
+      }
+    }
+  },
+  "leakage_tests": {
+    "CISO": "PASS (max_diff=0.0)",
+    "SWPP": "PASS (max_diff=0.0)",
+    "LGEE": "PASS (max_diff=0.0)"
+  }
+}

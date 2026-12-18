@@ -1,0 +1,3 @@
+BA,deadline_h,N_windows,ora_red_base_%,ora_red_otherGas_%,p24_ret_base_%,p24_ret_otherGas_%,ml_ret_base_%,ml_ret_otherGas_%,ml_minus_p24_otherGas_pp,ml_minus_p24_otherGas_CI95
+CISO,12,8512,15.75,18.7,87.58,91.73,89.7,93.13,1.4,"(0.69, 2.27)"
+CISO,24,8436,24.87,31.97,83.17,92.79,86.09,94.36,1.57,"(0.72, 2.78)"
