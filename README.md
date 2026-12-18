@@ -26,3 +26,15 @@ Reproducible Python pipeline and output artifacts evaluating how much of an idea
 1. Install dependencies (Python 3.10+):
    ```bash
    pip install pandas numpy scikit-learn matplotlib openpyxl
+2. Open and run `eia930.ipynb` sequentially in Google Colab or Jupyter.
+3. Cell 1 downloads the four official 6-month bulk CSV files directly from the U.S. EIA (`[https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/)`) into `data_raw/` and logs SHA-256 checksums in `outputs/phase1_manifest.json`. Raw bulk CSVs (~177 MB) are excluded from this repository to keep the repo lightweight.
+
+## Data Sources & Emission Factors
+- **Hourly Grid Telemetry:** U.S. Energy Information Administration, Form EIA-930 Six-Month Balance Files (`2024_Jan_Jun`, `2024_Jul_Dec`, `2025_Jan_Jun`, `2025_Jul_Dec`).
+- **Fuel Emission Factors:** U.S. EIA FAQ 74 (2023 U.S. utility-scale averages, updated Dec 11, 2024: Coal 2.31, Natural Gas 0.96, Petroleum 2.46 lbs CO₂/kWh; zero direct operational CO₂ for nuclear, hydro, solar, wind, and geothermal).
+
+## Claim Boundary
+Results measure generation-based average CO₂ intensity without cross-border import attribution, plant-specific marginal dispatch modeling, or external weather forecasts.
+
+## License
+MIT License — see `LICENSE`.
