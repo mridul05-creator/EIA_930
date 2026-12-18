@@ -27,7 +27,7 @@ Reproducible Python pipeline and output artifacts evaluating how much of an idea
    ```bash
    pip install pandas numpy scikit-learn matplotlib openpyxl
 2. Open and run `eia930.ipynb` sequentially in Google Colab or Jupyter.
-3. Cell 1 downloads the four official 6-month bulk CSV files directly from the U.S. EIA (`[https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/](https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/)`) into `data_raw/` and logs SHA-256 checksums in `outputs/phase1_manifest.json`. Raw bulk CSVs (~177 MB) are excluded from this repository to keep the repo lightweight.
+3. Cell 1 downloads the four official 6-month bulk CSV files directly from the U.S. EIA `https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/` into `data_raw/` and logs SHA-256 checksums in `outputs/phase1_manifest.json`. Raw bulk CSVs (~177 MB) are excluded from this repository to keep the repo lightweight.
 
 ## Data Sources & Emission Factors
 - **Hourly Grid Telemetry:** U.S. Energy Information Administration, Form EIA-930 Six-Month Balance Files (`2024_Jan_Jun`, `2024_Jul_Dec`, `2025_Jan_Jun`, `2025_Jul_Dec`).
