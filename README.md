@@ -1,4 +1,4 @@
-# Beyond Perfect Foresight: How Grid Generation Structure Governs Forecast Value in Carbon-Aware AI Scheduling
+# Beyond Perfect Foresight: Forecast Value in Carbon-Aware AI Scheduling (2025 Form EIA-930 Testbed)
 
 Reproducible Python pipeline and output artifacts evaluating how much of an ideal oracle's generation-based CO₂ savings survive realistic forecasting when comparing **24-hour persistence** against a **lightweight gradient-boosted model (`HistGradientBoostingRegressor`)** across three contrasting U.S. Form EIA-930 balancing authorities in 2025.
 
